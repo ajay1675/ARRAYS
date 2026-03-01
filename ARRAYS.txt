@@ -1,0 +1,234 @@
+Print array
+
+import java.util.Scanner;
+public class PrintArray {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for(int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+Summation
+
+import java.util.Scanner;
+public class Summation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+        int sum = 0;
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+            sum += arr[i];
+        }
+
+        System.out.println(sum);
+    }
+}
+
+Search with cops
+
+import java.util.Scanner;
+public class SearchWithCops {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int key = sc.nextInt();
+        boolean found = false;
+
+        for(int i = 0; i < n; i++) {
+            if(arr[i] == key) {
+                found = true;
+                break;
+            }
+        }
+
+        if(found)
+            System.out.println("Found");
+        else
+            System.out.println("Not Found");
+    }
+}
+
+Max one
+
+import java.util.Scanner;
+public class MaxOne {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+        int count = 0;
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+            if(arr[i] == 1)
+                count++;
+        }
+
+        System.out.println(count);
+    }
+}
+
+MIN array
+
+import java.util.Scanner;
+public class MinArray {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+        int min = Integer.MAX_VALUE;
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+            if(arr[i] < min)
+                min = arr[i];
+        }
+
+        System.out.println(min);
+    }
+}
+
+Palindrome!
+
+import java.util.Scanner;
+public class PalindromeArray {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        boolean isPalindrome = true;
+
+        for(int i = 0; i < n/2; i++) {
+            if(arr[i] != arr[n - 1 - i]) {
+                isPalindrome = false;
+                break;
+            }
+        }
+
+        if(isPalindrome)
+            System.out.println("YES");
+        else
+            System.out.println("NO");
+    }
+}
+
+Local MAX
+
+import java.util.Scanner;
+public class LocalMax {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for(int i = 1; i < n - 1; i++) {
+            if(arr[i] > arr[i - 1] && arr[i] > arr[i + 1])
+                System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+Local MIN
+
+import java.util.Scanner;
+public class LocalMin {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for(int i = 1; i < n - 1; i++) {
+            if(arr[i] < arr[i - 1] && arr[i] < arr[i + 1])
+                System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+Fibonacci
+
+import java.util.Scanner;
+public class FibonacciArray {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] fib = new int[n];
+
+        if(n > 0)
+            fib[0] = 0;
+        if(n > 1)
+            fib[1] = 1;
+
+        for(int i = 2; i < n; i++) {
+            fib[i] = fib[i - 1] + fib[i - 2];
+        }
+
+        for(int i = 0; i < n; i++) {
+            System.out.print(fib[i] + " ");
+        }
+    }
+}
+
+Frequency
+
+import java.util.Scanner;
+public class Frequency {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int key = sc.nextInt();
+        int count = 0;
+
+        for(int i = 0; i < n; i++) {
+            if(arr[i] == key)
+                count++;
+        }
+
+        System.out.println(count);
+    }
+}
